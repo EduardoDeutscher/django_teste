@@ -204,4 +204,10 @@ cython_debug/
 # Marimo
 marimo/_static/
 marimo/_lsp/
+
+# Text backup files
+*.bak
+
+# Database
+*.sqlite3
 __marimo__/
